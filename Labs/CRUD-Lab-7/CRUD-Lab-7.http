@@ -1,0 +1,6 @@
+@CRUD_Lab_7_HostAddress = http://localhost:5027
+
+GET {{CRUD_Lab_7_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
